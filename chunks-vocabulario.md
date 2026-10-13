@@ -1,0 +1,190 @@
+# English Coach 90 — Banco cumulativo de chunks e vocabulário
+
+**Atualizado em:** 12/10/2026  
+**Objetivo:** inglês funcional para conversação, listening, entrevistas e trabalho com tecnologia, IA e startups.  
+**Método:** aprender expressões em contexto (vídeos em inglês), compreender pelo ouvido, repetir (shadowing), produzir frases próprias e revisar com repetição espaçada.
+
+> **Nota de integridade:** consolidação do histórico de estudos disponível até esta data. A data individual de aquisição de cada item não foi registrada sistematicamente; exemplos são frases pedagógicas, não necessariamente citações literais do usuário. O domínio de cada chunk é estimado pelas práticas observadas, não por teste formal. Este arquivo é a base inicial editável do segundo cérebro; não é ainda um banco SQLite nem um registro automático.
+
+## Legenda de acompanhamento
+- **Produção observada:** o aluno conseguiu usar em frase própria, às vezes com correção.
+- **Reconhecimento observado:** compreendeu em listening ou interpretação.
+- **Revisar:** ainda precisa de recuperação ativa ou correção frequente.
+- **A consolidar:** apareceu nas aulas, mas sem evidência suficiente de domínio.
+
+## 1. Apresentação, interesses e objetivos
+
+| Chunk | Significado | Exemplo natural | Situação |
+|---|---|---|---|
+| I'm trying to… | Estou tentando… | I'm trying to improve my English. | Reconhecimento observado |
+| I'm interested in… | Tenho interesse em… | I'm interested in technology and AI. | Reconhecimento observado |
+| I'm looking for… | Estou procurando… | I'm looking for new opportunities abroad. | Produção observada |
+| I'm good at… | Sou bom em… | I'm good at growth marketing. | A consolidar |
+| I have experience in… | Tenho experiência em… | I have experience in marketing and automation. | A consolidar |
+| I work in… | Trabalho na área de… | I work in growth and technology. | A consolidar |
+| Right now… | Neste momento… | Right now, I'm focusing on English. | Reconhecimento observado |
+| I'm focused on + -ing | Estou focado em… | I'm focused on learning AI engineering. | A consolidar |
+| New opportunities abroad | Novas oportunidades no exterior | I'm looking for new opportunities abroad. | Produção observada |
+| Especially in… | Especialmente em… | Especially in Estonia. | A consolidar |
+| I want to… | Eu quero… | I want to work abroad. | Reconhecimento observado |
+| I need to… | Eu preciso… | I need to practice more. | Produção observada |
+| I'm going to… | Eu vou… | I'm going to build an AI agent. | A consolidar |
+
+## 2. Opiniões, perguntas e conversação
+
+| Chunk | Significado | Exemplo natural | Situação |
+|---|---|---|---|
+| I think… | Eu acho que… | I think my English is getting better. | Produção observada |
+| I don't think… | Eu não acho que… | I don't think there's a perfect blueprint. | Produção observada; revisar construção |
+| I don't think there's… | Não acho que exista… | I don't think there's a perfect solution. | Revisar |
+| I feel like… | Eu sinto que / tenho a impressão de que… | I feel like I'm getting better. | Produção observada; revisar |
+| I mean… | Quero dizer… | I mean, it's not easy. | Reconhecimento observado |
+| What do you mean? | O que você quer dizer? | What do you mean by that? | Reconhecimento observado |
+| What does it mean? | O que isso significa? | What does this word mean? | Reconhecimento observado |
+| It means a lot to me | Isso significa muito para mim | This opportunity means a lot to me. | A consolidar |
+| By the way… | A propósito… | By the way, I have a question. | A consolidar |
+| I'm also… / I also… | Eu também… | I'm also learning Python. | A consolidar |
+| …too | …também | I want to learn that too. | A consolidar |
+| I often… | Eu costumo / frequentemente… | I often watch videos in English. | Reconhecimento observado |
+| What kind of…? | Que tipo de…? | What kind of role are you looking for? | Reconhecimento observado |
+| Kind of… | Meio que / um pouco… | It's kind of difficult. | Reconhecimento observado |
+| I'm so tired | Estou tão cansado | I'm so tired today. | A consolidar |
+| I agree. | Eu concordo. | I agree. | Reconhecimento observado |
+| I don't agree. | Eu não concordo. | I don't agree with that idea. | A consolidar |
+| I agree with you. | Eu concordo com você. | I agree with you, but we need more time. | Produção observada |
+| I totally agree. | Concordo totalmente. | I totally agree with you. | A consolidar |
+| Do you agree? | Você concorda? | Do you agree with this approach? | A consolidar |
+| 'Cause / cuz… | Porque… (informal) | I'm learning 'cause I practice every day. | Produção espontânea observada |
+
+## 3. Tempo, frequência e progresso
+
+| Chunk | Significado | Exemplo natural | Situação |
+|---|---|---|---|
+| Each day… | A cada dia… | I'm learning each day. | Produção observada |
+| Each time… | A cada vez… | Each time I practice, I improve. | Reconhecimento observado |
+| Every day… | Todos os dias… | I practice every day. | Produção observada |
+| I've been + -ing | Venho fazendo… | I've been studying English. | A consolidar |
+| Has been + -ing | Tem estado fazendo… | He has been working hard. | A consolidar |
+| For the last few months | Nos últimos meses | I've been learning for the last few months. | A consolidar |
+| I'm getting better | Estou melhorando | I'm getting better. | Produção observada |
+| Is getting better | Está melhorando | My English is getting better. | Produção observada |
+| Getting better at + -ing | Ficando melhor em… | I'm getting better at speaking English. | Revisar: at + -ing |
+| As I get more… | À medida que ganho mais… | As I get more experience, I improve. | Reconhecimento observado; revisar produção |
+| Even in small ways | Mesmo que de pequenas maneiras / ainda que aos poucos | I'm getting better, even in small ways. | Produção observada |
+| Little by little | Pouco a pouco | I'm improving little by little. | A consolidar |
+| Pay attention | Prestar atenção | Pay attention to the pronunciation. | Reconhecimento observado |
+| Who's been + -ing | Quem tem estado… | Who's been paying attention? | A consolidar |
+| Currently… | Atualmente / no momento | I'm currently studying English and learning Python. | Produção observada |
+
+## 4. Capacidade, aprendizagem e ação
+
+| Chunk | Significado | Exemplo natural | Situação |
+|---|---|---|---|
+| Be able to + verbo | Conseguir / ser capaz de… | I want to be able to speak fluently. | Reconhecimento observado; revisar produção |
+| Being able to… | Ser capaz de… | What matters is being able to learn. | Reconhecimento observado |
+| This is how to… | É assim que se faz… | This is how to learn faster. | A consolidar |
+| You have to + verbo | Você tem que… | You have to practice. | A consolidar |
+| Has to… | Tem que / precisa… | Something has to change. | A consolidar |
+| Has to happen | Precisa acontecer | One thing has to happen. | A consolidar |
+| The key to + -ing | A chave para… | The key to learning is practice. | Reconhecimento observado |
+| Through + substantivo / -ing | Através de / por meio de… | I'm improving through daily practice. | Produção observada |
+| Through daily practice | Por meio da prática diária | I learn through daily practice. | Produção observada |
+| Instead of + -ing | Em vez de… | Instead of waiting, I practice. | Produção observada; revisar -ing |
+| Instead of waiting | Em vez de esperar | Instead of waiting, I practice every day. | Produção observada |
+| Instead of complaining | Em vez de reclamar | Instead of complaining, I study a little every day. | Revisar: complaining, não complain |
+| The way that you… | A maneira como você… | The way that you practice matters. | A consolidar |
+| Solving problems | Resolver problemas | I'm getting better at solving problems. | Reconhecimento observado |
+
+## 5. Caminho, planos e significado
+
+| Chunk | Significado | Exemplo natural | Situação |
+|---|---|---|---|
+| When it comes to… | Quando se trata de… | When it comes to AI, I'm curious. | A consolidar |
+| Walking this path | Percorrendo esse caminho | I'm learning while walking this path. | A consolidar |
+| Is meant for you / me | É destinado a você / mim | This opportunity is meant for you. | Reconhecimento observado |
+| What really matters is… | O que realmente importa é… | What really matters is learning every day. | Produção observada; revisar matters com -s |
+| It matters | Isso importa | Practice matters. | Reconhecimento observado |
+| It doesn't matter | Não importa | It doesn't matter if you make mistakes. | A consolidar |
+| It matters more than… | Importa mais do que… | Consistency matters more than speed. | A consolidar |
+| A blueprint for… | Um plano detalhado para… | There's no perfect blueprint for success. | Reconhecimento observado |
+| Follow the blueprint | Seguir o plano | You don't have to follow the blueprint. | A consolidar |
+| Someone else | Outra pessoa | Someone else can help. | Reconhecimento observado |
+| Someone else's… | De outra pessoa | I don't want to follow someone else's path. | Reconhecimento observado |
+| My own… | Meu próprio / minha própria… | I'm building my own path. | Reconhecimento observado |
+
+## 6. Outros padrões vistos
+
+| Chunk | Significado | Exemplo natural | Situação |
+|---|---|---|---|
+| Verb + them | Verbo + eles/elas | I want to help them. | A consolidar |
+| They + verb + me | Eles/elas fazem algo comigo | They inspire me. | A consolidar |
+| To do… | Para fazer… | I have a lot to do. | A consolidar |
+| All of their… | Todos os… deles/delas | All of their customers. | A consolidar |
+| Are going to be + -ing | Estarão fazendo… | They are going to be working. | A consolidar |
+| Headlines like this | Manchetes como esta | Headlines like this get attention. | A consolidar |
+| The thesis has been… | A tese tem sido… | The thesis has been consistent. | A consolidar |
+
+## 7. Vocabulário contextualizado
+
+| Palavra | Significado | Frase de contexto | Nota |
+|---|---|---|---|
+| Keyboard | Teclado | I use my keyboard every day. | Reconhecida em vídeo |
+| Mean | Significar / querer dizer | What do you mean? | Não confundir com intend = pretender |
+| Meant | Passado de mean; também 'destinado' | This was meant for you. | Depende do contexto |
+| Through | Através de / por meio de | I learn through practice. | Pronúncia /θruː/; reforçar pelo ouvido |
+| Currently | Atualmente | I'm currently working on a project. | Encontrada espontaneamente em vídeo |
+| Agree | Concordar | I agree with you. | Agree with someone |
+| Blueprint | Planta técnica; plano detalhado | There's no perfect blueprint for success. | Uso figurado em startups |
+| Matter | Importar / ter importância | What really matters is learning. | Reforçar matters com -s |
+| Path | Caminho | I'm following my own path. | Literal e figurado |
+| Solve | Resolver | I want to solve problems. | Solving problems |
+| Key | Chave; fator essencial | The key is consistency. | The key to + -ing |
+| Role | Cargo / função | I'm looking for a new role. | Carreira e entrevistas |
+| Keywords | Palavras-chave | I recognize some keywords. | Listening |
+| Empty | Vazio | The page was empty. | Encontrada em vídeo |
+| Complain | Reclamar | Instead of complaining, I practice. | Nova em 12/10; complain → complaining |
+| Waiting | Esperando | Instead of waiting, I practice. | Wait → waiting |
+| Experience | Experiência | As I get more experience, I improve. | Incontável nesse uso |
+| Practice | Praticar / prática | I'm practicing every day. | Verbo: practicing (inglês americano) |
+| Improve | Melhorar | I'm improving my English. | Alternativa a get better |
+| Abroad | No exterior | I'm looking for opportunities abroad. | Sem 'in' antes de abroad |
+| Each | Cada | Each day I learn something. | Each day / each time |
+| Often | Frequentemente | I often watch videos in English. | Pronúncia variável com ou sem /t/ |
+| Kind | Tipo / espécie; em kind of = meio que | What kind of role? | Aprender em expressões |
+
+## 8. Registro de erros úteis e correções
+
+| Tentativa | Forma-alvo | Regra / observação |
+|---|---|---|
+| My English are improving. | My English is improving. | English é singular nesse uso |
+| I'm practing every day. | I'm practicing every day. | Practice → practicing |
+| Every days | Every day | Expressão de frequência sem -s |
+| What really matter is… | What really matters is… | Matters com -s |
+| What really matters is learn… | What really matters is learning… | Aqui a atividade funciona com -ing |
+| I'm getting better an speak English. | I'm getting better at speaking English. | Better at + -ing |
+| Instead of complain… | Instead of complaining… | Instead of + -ing |
+| I agree with you, but I think a need… | I agree with you, but I think I need… | I = eu; we = nós |
+| I feel like I'm getting better and even in small ways. | I feel like I'm getting better, even in small ways. | Sem 'and' nesse encaixe |
+
+## 9. Revisão prioritária
+
+1. **What really matters is…** — automatizar construção e -s em matters.
+2. **Instead of + -ing** — treinar waiting / complaining / studying.
+3. **Getting better at + -ing** — praticar speaking / listening / solving.
+4. **I feel like…** — produzir sem depender de prompt.
+5. **Even in small ways** — reconhecer pelo som e recuperar sem legenda.
+6. **As I get more…** — transferir compreensão para fala.
+7. **Be able to / being able to** — usar em objetivos profissionais.
+8. **Through** — escuta e produção em contextos variados.
+9. **Currently** e **agree with** — usar em apresentações e opiniões.
+
+## 10. Protocolo de atualização futura
+
+Para cada novo item encontrado em vídeo, registrar:
+- **expressão original** e **timestamp/link do vídeo**, quando disponíveis;
+- **significado no contexto**, não apenas tradução isolada;
+- **exemplo original** e **frase criada pelo aluno**;
+- **evidência:** reconheceu no listening? produziu sem ajuda? precisou de correção?;
+- **última prática**, **próxima revisão** e **erros recorrentes**.
+
+**Ciclo sugerido:** revisão após 1, 3, 7, 14 e 30 dias, ajustada ao desempenho. Alternar vídeo real, listening/shadowing e conversação. Não tratar compreensão como sinônimo de produção espontânea.
