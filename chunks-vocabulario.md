@@ -188,3 +188,11 @@ Para cada novo item encontrado em vídeo, registrar:
 - **última prática**, **próxima revisão** e **erros recorrentes**.
 
 **Ciclo sugerido:** revisão após 1, 3, 7, 14 e 30 dias, ajustada ao desempenho. Alternar vídeo real, listening/shadowing e conversação. Não tratar compreensão como sinônimo de produção espontânea.
+
+## 11. Próxima aula — família SOME / ANY / EVERY / NO (pendente)
+
+**Retomar na próxima sessão:** pronomes de pessoa, coisa e lugar, contrastando someone/anyone/everyone/no one; something/anything/everything/nothing; somewhere/anywhere/everywhere/nowhere. SOME frequentemente em afirmações, ANY em perguntas/negações ou sentido de qualquer, EVERY totalidade, NO ausência. Everyone + verbo singular. Trabalhar em chunks, uma frase por vez.
+
+**Primeiro exercício pendente (não respondido):** traduzir «Eu não conheço ninguém na Estônia ainda.» Resposta-alvo: “I don't know anyone in Estonia yet.” Não revelar a resposta antes da tentativa do aluno.
+
+**Revisões observadas na sessão anterior:** want to + verbo (aluno omitiu *to* repetidamente); learn how to build (não *learn built*); abroad sem preposição; instead of + -ing (progresso bom); I'm + -ing; new vs news; spelling opportunities. A frase “My English is getting better because I practice every day” foi produzida corretamente.
