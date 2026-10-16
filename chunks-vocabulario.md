@@ -196,3 +196,29 @@ Para cada novo item encontrado em vídeo, registrar:
 **Primeiro exercício pendente (não respondido):** traduzir «Eu não conheço ninguém na Estônia ainda.» Resposta-alvo: “I don't know anyone in Estonia yet.” Não revelar a resposta antes da tentativa do aluno.
 
 **Revisões observadas na sessão anterior:** want to + verbo (aluno omitiu *to* repetidamente); learn how to build (não *learn built*); abroad sem preposição; instead of + -ing (progresso bom); I'm + -ing; new vs news; spelling opportunities. A frase “My English is getting better because I practice every day” foi produzida corretamente.
+
+
+## 12. Sessão de speaking — 16/10/2026: already, have, sent e this morning
+
+**Contexto:** treino oral em situações cotidianas e de trabalho. O aluno repetiu as frases em blocos, com hesitações iniciais, e conseguiu produzir as versões finais após apoio.
+
+| Chunk | Significado | Pronúncia aproximada (PT-BR) | Evidência |
+|---|---|---|---|
+| I already had lunch. | Eu já almocei. | ai ól-ré-di réd lântch | Repetição correta após correção |
+| I've already finished my report. | Eu já terminei meu relatório. | aiv ól-ré-di fínisht mai ri-pórt | Produção em blocos após apoio |
+| I've already sent the email to the client. | Já enviei o e-mail para o cliente. | aiv ól-ré-di sént dhi í-meil tu dhâ cláient | Produção em blocos após apoio |
+| I've already sent it. | Já enviei. | aiv ól-ré-di sént it | Repetição correta |
+| I sent it this morning. | Enviei hoje de manhã. | ai sént it dhis mór-nin | Repetição correta após correção |
+| I already sent it. | Eu já enviei. | ai ól-ré-di sént it | Alternativa natural no inglês americano |
+
+**Regras e contrastes:**
+- **Already** = já; contrastar com **yet** = ainda/já em perguntas e **still** = ainda/continua.
+- **I've** é contração de **I have**; **I've already sent** usa present perfect, enquanto **I already sent** usa simple past (ambos possíveis em inglês americano, conforme contexto).
+- **Send → sent → sent**; não usar *send* para uma ação já concluída.
+- **I already had lunch** (simple past); evitar *I've already have lunch*.
+- **This morning**, não *today morning* nem *to this morning*.
+- **Send the email to the client**; **I sent it** precisa de objeto para retomar o e-mail.
+- **Report** = relatório; não *relatory*.
+- Pronúncias em português são aproximações pedagógicas, não transcrição fonética precisa.
+
+**Próxima revisão:** retomar speaking com recuperação ativa sem pistas e alternar com fundamentos estruturais: can/can't, want to + verbo, to be + -ing, in/on/at, someone/anyone/everyone/no one, perguntas e ordem das palavras. Manter um exercício por vez e priorizar produção espontânea.
