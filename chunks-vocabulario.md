@@ -222,3 +222,19 @@ Para cada novo item encontrado em vídeo, registrar:
 - Pronúncias em português são aproximações pedagógicas, não transcrição fonética precisa.
 
 **Próxima revisão:** retomar speaking com recuperação ativa sem pistas e alternar com fundamentos estruturais: can/can't, want to + verbo, to be + -ing, in/on/at, someone/anyone/everyone/no one, perguntas e ordem das palavras. Manter um exercício por vez e priorizar produção espontânea.
+
+
+## 13. Fundamentos — demonstrativos THIS / THAT / THESE / THOSE (17/10/2026)
+
+**Prioridade:** Fundação, semanas 1–4. Estudar e revisar na conversação; compreensão ainda não consolidada (aluno perguntou novamente por *those*).
+
+| Demonstrativo | Tradução aproximada | Número / distância | Exemplo natural | Pronúncia aproximada |
+|---|---|---|---|---|
+| This | este/esta/isto | singular, perto | This is my laptop. | dhís |
+| That | aquele/aquela/aquilo; esse/essa | singular, longe ou já mencionado | That company is hiring. | dhét |
+| These | estes/estas | plural, perto | These AI tools are useful. | dhíiz |
+| Those | aqueles/aquelas; esses/essas | plural, longe ou já mencionado | Those companies are hiring developers. | dhôuz |
+
+**Contrastes:** this → these (perto, singular → plural); that → those (longe, singular → plural). Com *to be*: this is / that is / these are / those are. Pronúncia de **th** sonoro exige língua levemente entre os dentes; a grafia em português é apenas uma aproximação.
+
+**Exercícios futuros, um por vez:** (1) traduzir “Aquelas empresas estão procurando desenvolvedores”; (2) escolher this/that/these/those por contexto; (3) conversação espontânea apontando objetos e falando de empresas e ferramentas. Revisões sugeridas 1, 3, 7, 14 e 30 dias conforme desempenho.
