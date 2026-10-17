@@ -250,3 +250,21 @@ Para cada novo item encontrado em vídeo, registrar:
 - **I'm looking for companies that are hiring.** — Estou procurando empresas que estão contratando.
 - **Revisar:** diferença entre *hire* e *hiring*, uso de *are hiring*, plural irregular ortográfico *company → companies* e a frase sem *that*: *Those companies are hiring* (não *Those companys that are hiring* para dizer “Aquelas empresas estão contratando”).
 - **Origem:** prática oral e exemplos de carreira/LinkedIn. **Estado:** em consolidação; retomar em 1, 3, 7, 14 e 30 dias conforme desempenho.
+
+
+## Chunk — ONCE + oração (17/10/2026)
+
+**Estrutura-alvo:** `Once + sujeito + verbo no presente simples, sujeito + will + verbo base` = **Assim que...**, para uma condição ou acontecimento futuro.
+
+- **Once I improve my English, I'll look for a job.** — Assim que eu melhorar meu inglês, vou procurar um emprego.
+- **Once I arrive in Estonia, I'll look for opportunities.** — Assim que eu chegar à Estônia, vou procurar oportunidades.
+- **Once I get a job, I'll improve my English.** — Assim que eu conseguir um emprego, vou melhorar meu inglês.
+- **Once I finish this project, I'll update my portfolio.** — Assim que eu terminar este projeto, vou atualizar meu portfólio.
+
+**Atenção:** na oração iniciada por *once* com sentido de futuro, normalmente usamos **presente simples**, não `will`: `Once I arrive` (não `Once I will arrive`). Não acrescentar *that* em `Once I improve...`.
+
+**Outros sentidos úteis:** `once` = **uma vez** (`once a week` = uma vez por semana); `at once` = **imediatamente**.
+
+**Pronúncia aproximada:** *uâns*.
+
+**Prática de recuperação ativa:** traduza “Assim que eu conseguir um emprego, vou melhorar meu inglês.”; depois crie uma frase sobre Python, IA ou Estônia. Revisar em 1, 3, 7, 14 e 30 dias conforme desempenho.
