@@ -238,3 +238,15 @@ Para cada novo item encontrado em vídeo, registrar:
 **Contrastes:** this → these (perto, singular → plural); that → those (longe, singular → plural). Com *to be*: this is / that is / these are / those are. Pronúncia de **th** sonoro exige língua levemente entre os dentes; a grafia em português é apenas uma aproximação.
 
 **Exercícios futuros, um por vez:** (1) traduzir “Aquelas empresas estão procurando desenvolvedores”; (2) escolher this/that/these/those por contexto; (3) conversação espontânea apontando objetos e falando de empresas e ferramentas. Revisões sugeridas 1, 3, 7, 14 e 30 dias conforme desempenho.
+
+
+## Vocabulário contextual — hiring (17/10/2026)
+
+- **hire** (verbo): contratar alguém para trabalhar. Pronúncia aproximada: *hái-er*.
+- **hiring**: contratando; usado em anúncios de vagas. Pronúncia aproximada: *hái-rin(g)*.
+- **We're hiring!** — Estamos contratando!
+- **Those companies are hiring.** — Aquelas empresas estão contratando.
+- **They're hiring developers.** — Eles estão contratando desenvolvedores.
+- **I'm looking for companies that are hiring.** — Estou procurando empresas que estão contratando.
+- **Revisar:** diferença entre *hire* e *hiring*, uso de *are hiring*, plural irregular ortográfico *company → companies* e a frase sem *that*: *Those companies are hiring* (não *Those companys that are hiring* para dizer “Aquelas empresas estão contratando”).
+- **Origem:** prática oral e exemplos de carreira/LinkedIn. **Estado:** em consolidação; retomar em 1, 3, 7, 14 e 30 dias conforme desempenho.
