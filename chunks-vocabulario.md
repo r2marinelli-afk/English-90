@@ -1,6 +1,6 @@
 # English Coach 90 — Banco cumulativo de chunks e vocabulário
 
-**Atualizado em:** 12/10/2026  
+**Atualizado em:** 17/10/2026  
 **Objetivo:** inglês funcional para conversação, listening, entrevistas e trabalho com tecnologia, IA e startups.  
 **Método:** aprender expressões em contexto (vídeos em inglês), compreender pelo ouvido, repetir (shadowing), produzir frases próprias e revisar com repetição espaçada.
 
@@ -268,3 +268,55 @@ Para cada novo item encontrado em vídeo, registrar:
 **Pronúncia aproximada:** *uâns*.
 
 **Prática de recuperação ativa:** traduza “Assim que eu conseguir um emprego, vou melhorar meu inglês.”; depois crie uma frase sobre Python, IA ou Estônia. Revisar em 1, 3, 7, 14 e 30 dias conforme desempenho.
+
+
+## Sessão 17/10/2026 — some / any / every / no
+
+**Aula concluída no Notion.** Foram feitos exercícios de lacunas (4/8 corretos inicialmente), transformações, seis frases autorais, cinco frases de shadowing e quatro respostas em conversação. Confiança autorrelatada: **5/10**. As frases corrigidas abaixo não representam domínio independente; são modelos para recuperação ativa.
+
+### Chunks e vocabulário praticados
+
+| Chunk | Significado | Evidência / revisão |
+|---|---|---|
+| I don't know anyone in Estonia yet. | Ainda não conheço ninguém na Estônia. | Shadowing; revisão de negativa com *anyone*. |
+| Does anyone here work with artificial intelligence? | Alguém aqui trabalha com IA? | Shadowing; *does + verbo base*. |
+| Everyone needs to keep learning. | Todo mundo precisa continuar aprendendo. | Shadowing; *everyone* é singular. |
+| I couldn't find anything useful. | Não consegui encontrar nada útil. | Shadowing; *couldn't + anything*. |
+| I want to work somewhere in Europe. | Quero trabalhar em algum lugar da Europa. | Shadowing; *somewhere in* + região. |
+| No one understood the meeting. | Ninguém entendeu a reunião. | Produção correta e independente na transformação. |
+| I can't find this tool anywhere. | Não consigo encontrar essa ferramenta em lugar nenhum. | Estrutura correta, ortografia de *anywhere* corrigida. |
+| I want to work with someone nice in Estonia. | Quero trabalhar com alguém legal na Estônia. | Produção autoral corrigida; *want to*, *work with*, *someone nice*. |
+| Anyone can learn English. | Qualquer pessoa pode aprender inglês. | Produção autoral reformulada; *anyone* em sentido de qualquer pessoa. |
+| Not everything makes me cry. | Nem tudo me faz chorar. | Produção autoral reformulada; *not everything*, *makes me*. |
+| Nothing happens by chance. | Nada acontece por acaso. | Produção autoral reformulada; *by chance*. |
+| I want to find someone nice somewhere beautiful abroad. | Quero encontrar alguém legal em algum lugar bonito no exterior. | Produção autoral corrigida; *somewhere beautiful* sem *in*. |
+| I would like to work remotely from anywhere in the world. | Gostaria de trabalhar remotamente de qualquer lugar do mundo. | Produção autoral corrigida; *would like to*, *remotely*, *from anywhere*. |
+| I know a lot of people who work with AI. | Conheço muitas pessoas que trabalham com IA. | Conversação corrigida; *people who*. |
+| I want to get better at both. | Quero melhorar nos dois. | Correção da conversação sobre Python e inglês; *get better at*. |
+| I'd like to work in Estonia because it's a tech hub. | Gostaria de trabalhar na Estônia porque é um polo tecnológico. | Conversação corrigida; *because it's*, *tech hub*. |
+| Everyone needs to understand that AI can help people in their jobs. | Todos precisam entender que a IA pode ajudar as pessoas no trabalho. | Conversação corrigida; usuário confirmou *help*, não *happy*. |
+
+**Mapa de vocabulário:** *someone* = alguém; *anyone* = alguém/ninguém em negativa/qualquer pessoa; *everyone* = todo mundo; *no one* = ninguém; *something* = algo; *anything* = algo/nada em negativa/qualquer coisa; *everything* = tudo; *nothing* = nada; *somewhere* = em algum lugar; *anywhere* = em algum lugar/em lugar nenhum/qualquer lugar; *nowhere* = em lugar nenhum; *remotely* = remotamente; *tech hub* = polo tecnológico; *by chance* = por acaso; *get better at* = melhorar em.
+
+### Erros úteis para revisar
+
+| Tentativa observada | Forma-alvo | Lógica |
+|---|---|---|
+| *I need anything to automate...* | I need **something** to automate... | Afirmação neutra: *something*. |
+| *Did you find something useful?* (exercício neutro) | Did you find **anything** useful? | Pergunta neutra costuma usar *anything*; *something* cabe quando se espera resposta positiva. |
+| *Anyone understood the problem...* | **No one** understood the problem... | *No one* indica ninguém. |
+| *I spoke to anyone...* | I spoke to **someone**... | Pessoa específica em frase afirmativa. |
+| *Do you found anything useful?* | **Did you find** anything useful? | Passado interrogativo: *did + verbo base*. |
+| *anyhere* | **anywhere** | Ortografia. |
+| *I want work someone fine...* | I **want to work with someone nice**... | *Want to*; *work with*; adjetivo após *someone*. |
+| *Anyone person to able learn English* | **Anyone can learn English.** | *Anyone* já significa qualquer pessoa; *can + verbo base*. |
+| *Not is everything that do me cry* | **Not everything makes me cry.** | *Not everything*; *makes + objeto + verbo*. |
+| *Nothing is for causale* | **Nothing happens by chance.** | Chunk idiomático; *nothing* concorda como singular. |
+| *in somewhere beautiful* | **somewhere beautiful** | Não usar *in* antes de *somewhere* neste caso. |
+| *I would to work romete...* | I **would like to work remotely from anywhere**... | *Would like to*; advérbio *remotely*; *from anywhere*. |
+| *Yes, I know* (resposta a *Do you...?*) | **Yes, I do.** | Resposta curta com *do*. |
+| *a lot improve anything* | **a lot of things to improve** | *A lot of + substantivo*. |
+| *because the technology center* | **because it's a tech hub** | *Because + oração completa*. |
+| *to happy the persons in your jobs* | AI can **help people in their jobs**. | *Help* = ajudar; *happy* = feliz. |
+
+**Plano de repetição espaçada:** recuperar frases sem consulta em **1, 3, 7, 14 e 30 dias**, priorizando *want to + verbo*, *would like to + verbo*, *can + verbo base*, *some/any/no*, singular com *everyone/everything/nothing* e preposições de *somewhere/anywhere*. Notion mantém o diário e o desempenho; GitHub mantém o banco cumulativo de chunks e vocabulário.
