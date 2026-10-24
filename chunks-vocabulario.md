@@ -320,3 +320,54 @@ Para cada novo item encontrado em vídeo, registrar:
 | *to happy the persons in your jobs* | AI can **help people in their jobs**. | *Help* = ajudar; *happy* = feliz. |
 
 **Plano de repetição espaçada:** recuperar frases sem consulta em **1, 3, 7, 14 e 30 dias**, priorizando *want to + verbo*, *would like to + verbo*, *can + verbo base*, *some/any/no*, singular com *everyone/everything/nothing* e preposições de *somewhere/anywhere*. Notion mantém o diário e o desempenho; GitHub mantém o banco cumulativo de chunks e vocabulário.
+
+
+## Revisão de chunks — 24/10/2026: spend, become, interested in, quickly
+
+**Contexto:** prática guiada de frases sobre Python, IA, trabalho no exterior e fluência. O aluno relata que nesta semana estudou menos de forma estruturada, mas manteve o hábito de assistir a vídeos em inglês com legendas em inglês. **Próxima ação:** revisar o banco cumulativo e retomar produção ativa, sem considerar os modelos corrigidos como domínio independente.
+
+| Chunk | Significado | Exemplo-alvo | Evidência / prioridade |
+|---|---|---|---|
+| I spent two hours + -ing | Passei duas horas fazendo algo | I spent two hours learning Python yesterday. | **Produção correta sem correção** |
+| I've spent a lot of time + -ing | Passei/tenho passado muito tempo fazendo algo | I've spent a lot of time improving my English. | Produção com correção (*of*, *improving*) |
+| I've been spending a lot of time + -ing | Tenho passado muito tempo fazendo algo | I've been spending a lot of time learning Python. | **Produção correta da estrutura** |
+| I want to become a/an... | Quero me tornar um/uma... | I want to become an AI engineer. | Produção corrigida; reforçar *to become* |
+| I love + -ing | Adoro fazer algo | I love solving problems using technology. | Produção corrigida; *love to solve* também é possível |
+| I'm interested in + -ing | Tenho interesse em fazer algo | I'm interested in developing AI agents to help companies grow. | **Revisar**: omissão de *in* e *-ing* |
+| Help + pessoa/empresa + verbo base | Ajudar alguém a fazer algo | AI agents help companies grow. | Revisar; *help companies to grow* também é correto |
+| I want to + verbo base | Quero fazer algo | I want to improve my English. | **Revisão prioritária**: omissão recorrente de *to* |
+| I plan to + verbo base | Pretendo fazer algo | I plan to work in Estonia. | **Produção correta** |
+| I want to ... because I plan to ... | Quero... porque pretendo... | I want to improve my English because I plan to work in Estonia. | Produção parcialmente correta; faltou *to* após *want* |
+| As quickly as possible | O mais rápido possível | I want to learn Python as quickly as possible. | Produção corrigida; não usar *a lot quickly* |
+| Very quickly | Muito rapidamente | AI is evolving very quickly. | Contraste introduzido na explicação |
+| I'm good at + -ing | Sou bom em fazer algo | I'm good at solving problems. | Revisão de preposição + -ing |
+| I'm focused on + -ing | Estou focado em fazer algo | I'm focused on improving my English. | Revisão de preposição + -ing |
+| Can / should / must + verbo base | Posso / deveria / devo fazer algo | I can learn English. | Revisão estrutural |
+| Be + -ing | Ação em andamento | I am studying English. | Revisão estrutural |
+
+### Vocabulário novo e contrastes
+
+- **spend / spent / spent** — gastar ou passar tempo; *spend time + -ing*.
+- **quick** — rápido (adjetivo); **quickly** — rapidamente (advérbio); **as quickly as possible** — o mais rápido possível.
+- **become** — tornar-se; **an AI engineer** — um engenheiro de IA (artigo *an* pelo som inicial de AI).
+- **solve problems** — resolver problemas; **using technology** — usando tecnologia; **applying technology** — aplicando tecnologia.
+- **grow** — crescer (verbo); **growth** — crescimento (substantivo).
+- **develop / developing** — desenvolver / desenvolvendo.
+- **technologies** — tecnologias (grafia); **Estonia** — Estônia (em inglês, sem acento).
+- **abroad** — no exterior; **plan to** — pretender fazer algo.
+
+### Erros úteis observados
+
+| Tentativa | Forma-alvo | Regra |
+|---|---|---|
+| *I've spent a lot time improve my English* | I've spent **a lot of time improving** my English. | *A lot of*; *spend time + -ing*. |
+| *I want through a AI engeenier* | I **want to become an AI engineer**. | *Want to become*; *an* antes do som vocálico de AI; grafia. |
+| *I love solve problemans apling tecnology* | I **love solving problems using technology**. | *Love + -ing* (ou *love to solve*); plural; grafia. |
+| *I'm interested develop AI agents to help companies a growh* | I'm **interested in developing** AI agents to help companies **grow**. | *Interested in + -ing*; *help + objeto + verbo base*; *growth* é substantivo. |
+| *I'm interested to Work ... I want learning new tecnologies* | I'm **interested in working** ... I **want to learn new technologies**. | Preposição *in + -ing* versus *want to + verbo base*. |
+| *I want learn Python a lot quickly as possible* | I **want to learn** Python **as quickly as possible**. | *Want to*; expressão fixa *as ... as possible*. |
+| *I want improve my English ... I plan to Work in Estônia* | I **want to improve** my English ... I **plan to work in Estonia**. | O aluno acertou *plan to*, mas omitiu *to* após *want*; minúscula; grafia. |
+
+**Mapa mental de estruturas:** (1) *want/need/plan/decide/would like + to + verbo base*; (2) após preposições como *in/at/on/instead of*, usar verbo com *-ing*; (3) após *can/should/must*, verbo base sem *to*; (4) *be + -ing* para ação em andamento. Essas são regras práticas, não explicação exaustiva: por exemplo, *love* aceita *-ing* e *to + verbo*.
+
+**Revisão recomendada para hoje:** recuperar de memória cinco frases usando *want to*, *plan to*, *interested in + -ing*, *spent time + -ing* e *as quickly as possible*; depois produzir duas frases próprias sobre carreira e Estônia. Retomar ciclo de 1/3/7/14/30 dias conforme acertos.
